@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução ao CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Minha primeira página com CSS</h1>
+        <p class="subtitulo">Aprendendo seletores e propriedades</p>
+    </header>
+    <main>
+        <section class="card">
+            <h2>Sobre o CSS</h2>
+            <p>
+                CSS é utilizado para controlar a aparência dos elementos
+            </p>
+            <a href="#">Saiba mais</a>
+        </section>
+        <section class="card destaque">
+            <h2>Conteúdo em destaque</h2>
+            <p id="mensagem">
+                Este elemento possui um identificador próprio
+            </p>
+            <button>Começar</button>
+        </section>
+        <section class="box-model">
+            <h2>Exemplos de Box Model</h2>
+
+            <p>
+                Todo elemento html pode possuir conteúdo, preenchimento, borda e margem
+            </p>
+
+            <div class="cards-box-model">
+                <article class="exemplo-box exemplo-conteudo">
+                    <h3>
+                        Conteúdo 
+                    </h3>
+                    <p>É o texto, imagem ou outro elemento que aparece dentro da "caixa"</p>
+                </article>
+                <article class="exemplo-box exemplo-padding">
+                    <h3>Padding</h3>
+                    <p>
+                        É o espaçamento interno entre o conteúdo e a borda do elemento
+                    </p>
+                </article>
+                <article class="exemplo-box exemplo-border">
+                    <h3>Border</h3>
+                    <p>
+                        É a borda que fica ao redor do conteúdo e do padding 
+                    </p>
+                </article>
+                <article class="exemplo-box exemplo-margin">
+                    <h3>Margin</h3>
+                    <p>
+                        É o espaçamento que separa um elemento dos demais
+                    </p>
+                </article>
+            </div>
+        </section>
+        <section class="demonstracao-completa">
+            <h2>Box Model Completo</h2>
+            <div class="area-margin">
+                margin 
+                <div class="area-border">
+                    border 
+                    <div class="area-padding">
+                        padding 
+                        <div class="area-conteudo">
+                            conteudo 
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

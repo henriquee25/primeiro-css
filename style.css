@@ -1,0 +1,154 @@
+:root{
+    --cor-primaria: #0056b3;
+    --cor-primaria-escura: #003f80;
+    --cor-fundo: #f2f4f7;
+    --cor-card: #ffff;
+    --cor-texto: #222;
+    --cor-texto-secundario: #6666;
+    --espacamento: 20px;
+    --arredondamento: 10px;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: arial, sans-serif;
+}
+
+header{
+    background-color: var(--cor-primaria);
+    color: var(--cor-card);
+    padding: 30px;
+    text-align: center;
+}
+
+h1{
+    margin: 0;
+}
+
+.subtitulo{
+    color: #dddd;
+}
+
+main{
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.card, .box-model, .demonstracao-completa{
+    background-color: var(--cor-card);
+    padding: var(--espacamento);
+    margin-bottom: var(--espacamento);
+    border: 1px solid #dddd;
+    border-radius: var(--arredondamento);
+}
+
+.card.destaque{
+    border-left: 6px solid orange;
+}
+
+.card p{
+    color: var(--cor-texto-secundario);
+    line-height: 1.6;
+}
+
+#mensagem{
+    color: darkred;
+    font-weight: bold;
+}
+
+a{
+    color: var(--cor-primaria);
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+button{
+    background-color: var(--cor-primaria);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: var(--cor-primaria-escura);
+}
+
+/* cards do box model */
+
+.cards-box-model{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.exemplo-box{
+    width: calc(50% - 10px);
+    min-height: 180px;
+    background-color: white;
+}
+
+.exemplo-box h3{
+    margin-top: 0;
+}
+
+.exemplo-conteudo{
+    background-color: #d9edf7;
+}
+
+.exemplo-padding{
+    background-color: #fff3cd;
+    padding: 40px
+}
+
+.exemplo-border{
+    padding: 20px;
+    border: 8px solid #dc3545;
+}
+
+.exemplo-margin{
+    padding: 20px;
+    border: 2px solid #6f42c1;
+    margin: 25px
+}
+
+.area-margin{
+    background-color: #f8c471;
+    padding: 20px;
+    text-align: center;
+}
+
+.area-border{
+    background-color: #e74c3c;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.area-padding{
+    background-color: #4e4e4e;
+    padding: 30px;
+    margin-top: 10px;
+}
+
+.area-conteudo{
+    background-color: #85c1e9;
+    padding: 30px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+@media (max-width: 700px){
+    .exemplo-box{
+        width: 100%;
+    }
+}
